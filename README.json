@@ -21,7 +21,7 @@
                 "open_issues": 152,
                 "owner": "chubin",
                 "repo": "cheat.sh",
-                "stars": 41895,
+                "stars": 41894,
                 "topics": [
                   "cheatsheet",
                   "cli",
@@ -77,11 +77,11 @@
                 "id": 15019962,
                 "language": "Markdown",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T00:53:45Z",
-                "open_issues": 316,
+                "last_commit": "2026-11-30T00:02:12Z",
+                "open_issues": 321,
                 "owner": "tldr-pages",
                 "repo": "tldr",
-                "stars": 64333,
+                "stars": 64337,
                 "topics": [
                   "android",
                   "bsd",
@@ -141,7 +141,7 @@
                 "language": "Markdown",
                 "license": "NOASSERTION",
                 "last_commit": "2026-09-21T10:44:33Z",
-                "open_issues": 274,
+                "open_issues": 276,
                 "owner": "adambard",
                 "repo": "learnxinyminutes-docs",
                 "stars": 12391,
@@ -165,7 +165,7 @@
                 "open_issues": 24,
                 "owner": "a8m",
                 "repo": "golang-cheat-sheet",
-                "stars": 8836,
+                "stars": 8837,
                 "topics": [
                   "cheat-sheets",
                   "cheatsheet",
@@ -211,7 +211,7 @@
                 "open_issues": 152,
                 "owner": "chubin",
                 "repo": "cheat.sh",
-                "stars": 41895,
+                "stars": 41894,
                 "topics": [
                   "cheatsheet",
                   "cli",
@@ -331,7 +331,7 @@
                 "open_issues": 10,
                 "owner": "ruanyf",
                 "repo": "simple-bash-scripts",
-                "stars": 1955,
+                "stars": 1956,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:31:53.316Z"
@@ -381,7 +381,7 @@
                 "open_issues": 136,
                 "owner": "LeCoupa",
                 "repo": "awesome-cheatsheets",
-                "stars": 46718,
+                "stars": 46725,
                 "topics": [
                   "backend",
                   "bash",
@@ -455,7 +455,7 @@
                 "open_issues": 14,
                 "owner": "alexanderepstein",
                 "repo": "Bash-Snippets",
-                "stars": 9955,
+                "stars": 9956,
                 "topics": [
                   "backup",
                   "bash",
@@ -485,7 +485,7 @@
                 "id": 49816796,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-18T17:31:05Z",
+                "last_commit": "2026-11-29T17:15:10Z",
                 "open_issues": 8,
                 "owner": "HariSekhon",
                 "repo": "DevOps-Bash-tools",
@@ -597,7 +597,7 @@
                 "open_issues": 76,
                 "owner": "cdleon",
                 "repo": "awesome-terminals",
-                "stars": 3066,
+                "stars": 3067,
                 "topics": [
                   "bash",
                   "c",
@@ -635,7 +635,7 @@
                 "open_issues": 12,
                 "owner": "awesome-lists",
                 "repo": "awesome-bash",
-                "stars": 10227,
+                "stars": 10226,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -689,7 +689,7 @@
                 "open_issues": 197,
                 "owner": "alebcay",
                 "repo": "awesome-shell",
-                "stars": 38041,
+                "stars": 38044,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -719,7 +719,7 @@
                 "open_issues": 5,
                 "owner": "agarrharr",
                 "repo": "awesome-cli-apps",
-                "stars": 20663,
+                "stars": 20667,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -743,10 +743,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-10T14:16:42Z",
-                "open_issues": 455,
+                "open_issues": 460,
                 "owner": "toolleeo",
                 "repo": "awesome-cli-apps-in-a-csv",
-                "stars": 2690,
+                "stars": 2689,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -832,7 +832,7 @@
                 "open_issues": 5,
                 "owner": "rothgar",
                 "repo": "awesome-tuis",
-                "stars": 21163,
+                "stars": 21168,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:31:53.316Z"
@@ -853,7 +853,7 @@
                 "open_issues": 112,
                 "owner": "sigoden",
                 "repo": "aichat",
-                "stars": 10613,
+                "stars": 10619,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -889,7 +889,7 @@
                 "open_issues": 124,
                 "owner": "TheR1D",
                 "repo": "shell_gpt",
-                "stars": 12328,
+                "stars": 12331,
                 "topics": [
                   "chatgpt",
                   "cheat-sheet",
@@ -924,10 +924,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-05-22T14:02:20Z",
-                "open_issues": 1999,
+                "open_issues": 2000,
                 "owner": "Aider-AI",
                 "repo": "aider",
-                "stars": 50298,
+                "stars": 50315,
                 "topics": [
                   "anthropic",
                   "chatgpt",
@@ -997,10 +997,10 @@
                 "language": "Rust",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-28T21:40:33Z",
-                "open_issues": 5606,
+                "open_issues": 5607,
                 "owner": "warpdotdev",
                 "repo": "warp",
-                "stars": 66167,
+                "stars": 66174,
                 "topics": [
                   "bash",
                   "linux",
@@ -1058,10 +1058,10 @@
                 "language": "Shell",
                 "license": "CC0-1.0",
                 "last_commit": "2024-07-26T15:27:31Z",
-                "open_issues": 158,
+                "open_issues": 159,
                 "owner": "k4m4",
                 "repo": "terminals-are-sexy",
-                "stars": 13167,
+                "stars": 13166,
                 "topics": [
                   "awesome-lists",
                   "cli-lovers",
@@ -1084,7 +1084,7 @@
                 "language": "Python",
                 "license": "CC0-1.0",
                 "last_commit": "2026-10-04T05:21:13Z",
-                "open_issues": 9,
+                "open_issues": 10,
                 "owner": "beucismis",
                 "repo": "awesome-fetch",
                 "stars": 607,
@@ -1119,7 +1119,7 @@
                 "open_issues": 38,
                 "owner": "chubin",
                 "repo": "awesome-console-services",
-                "stars": 6620,
+                "stars": 6621,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1140,7 +1140,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:41:08.703Z",
+    "last_updated": "2026-11-30T02:13:45.728Z",
     "original_repository_info": {
       "archived": false,
       "description": ":godmode: Ultimate list of Linux bash commands, cheatsheets and resources",
